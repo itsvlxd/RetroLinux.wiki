@@ -4,7 +4,7 @@ These two steps make sure your system can **reach the internet** during and afte
 
 ---
 
-## Step 10 · Mirror regions
+## Step 15 · Mirror regions
 
 Package **mirrors** are the servers your system downloads packages from. Choosing good mirrors near you makes installs and updates much faster.
 
@@ -29,7 +29,7 @@ Your region and custom URL are stored (`MIRROR_REGIONS`, `CUSTOM_MIRRORS`) and p
 
 ---
 
-## Step 24 · Network connectivity check
+## Step 16 · Network connectivity check
 
 This step verifies your internet connection works, because packages, the AUR helper, and the RetroLinux repo are all downloaded during installation.
 

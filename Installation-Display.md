@@ -1,10 +1,10 @@
 # Display
 
-This step (Step 7) asks about your monitor so the installer can pick sensible defaults for both the boot screen and the desktop. There are two parts: the **aspect ratio** and the **resolution**.
+This step (Step 10) asks about your monitor so the installer can pick sensible defaults for both the boot screen and the desktop. There are two parts: the **aspect ratio** and the **resolution**.
 
 ---
 
-## Step 7 · Display settings
+## Step 10 · Display settings
 
 ### 1. Aspect ratio
 

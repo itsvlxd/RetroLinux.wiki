@@ -4,7 +4,7 @@ These four steps pick the everyday applications that come preinstalled: an **AUR
 
 ---
 
-## Step 20 · AUR helper
+## Step 21 · AUR helper
 
 The **AUR** (Arch User Repository) is where community packages live — millions of packages not in the official repos. The installer picks your AUR helper:
 
@@ -17,7 +17,7 @@ Both work the same way day-to-day (`yay -S <pkg>` vs `paru -S <pkg>`). Your `ret
 
 ---
 
-## Step 21 · Default text editor
+## Step 22 · Default text editor
 
 Pick the editor used by default across the system (for `$EDITOR`, git commits, cron, and other tools):
 
@@ -33,7 +33,7 @@ Pick the editor used by default across the system (for `$EDITOR`, git commits, c
 
 ---
 
-## Step 22 · Default file manager
+## Step 23 · Default file manager
 
 Choose the file manager used when you open folders:
 
@@ -46,7 +46,7 @@ Choose the file manager used when you open folders:
 
 ---
 
-## Step 23 · Browser
+## Step 24 · Browser
 
 Pick which browser to install:
 

@@ -4,7 +4,7 @@ These two steps decide **which Linux kernel** runs and **how the boot menu looks
 
 ---
 
-## Step 14 · Kernel
+## Step 13 · Kernel
 
 Pick the Linux kernel — the core of the operating system:
 
@@ -20,7 +20,7 @@ Pick the Linux kernel — the core of the operating system:
 
 ---
 
-## Step 15 · Bootloader (GRUB)
+## Step 14 · Bootloader (GRUB)
 
 The installer configures **GRUB** as your bootloader with several choices:
 

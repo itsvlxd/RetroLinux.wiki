@@ -4,7 +4,7 @@ These steps enable the background services you may need: **Bluetooth**, **finger
 
 ---
 
-## Step 16 · Bluetooth
+## Step 17 · Bluetooth
 
 Enable the **Bluetooth service** if you use Bluetooth headphones, keyboards, mice, or other devices.
 
@@ -15,7 +15,7 @@ Enable the **Bluetooth service** if you use Bluetooth headphones, keyboards, mic
 
 ---
 
-## Step 17 · Fingerprint
+## Step 18 · Fingerprint
 
 Optionally enable **fingerprint authentication** for login and sudo.
 
@@ -29,7 +29,7 @@ Optionally enable **fingerprint authentication** for login and sudo.
 
 ---
 
-## Step 18 · Printing (CUPS)
+## Step 19 · Printing (CUPS)
 
 Enable the **CUPS printing service** to connect and manage printers.
 
@@ -40,7 +40,7 @@ Enable the **CUPS printing service** to connect and manage printers.
 
 ---
 
-## Step 19 · SSH
+## Step 20 · SSH
 
 **SSH** lets you log into and manage this machine remotely. The installer asks several questions:
 

@@ -4,7 +4,7 @@ These two steps decide **where** RetroLinux goes (which disk) and **how** it pro
 
 ---
 
-## Step 12 · Disk selection
+## Step 11 · Disk selection
 
 This is the most important step. You pick **which disk to install RetroLinux onto**.
 
@@ -23,7 +23,7 @@ The disk name is stored as `DISK_SELECTED` (for example `/dev/sda`) and used by 
 
 ---
 
-## Step 13 · Disk encryption (LUKS)
+## Step 12 · Disk encryption (LUKS)
 
 You can enable **LUKS encryption** to protect your data at rest — if your laptop is stolen, the drive contents stay unreadable without the password.
 

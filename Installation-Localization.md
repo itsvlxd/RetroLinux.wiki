@@ -4,7 +4,7 @@ Localization means making the system speak *your* language and layout — your k
 
 ---
 
-## Step 8 · Keyboard layout
+## Step 7 · Keyboard layout
 
 Pick the layout that matches your physical keyboard. There are **48 options**, including English (US/UK), Dvorak, French, German, Spanish, Russian, Japanese, and more.
 
@@ -27,7 +27,7 @@ The installer **applies the layout to the live environment immediately** (`rx_se
 
 ---
 
-## Step 9 · System language (locale)
+## Step 8 · System language (locale)
 
 Choose the system language. This sets your **locale**, which controls:
 
@@ -41,7 +41,7 @@ The list is the full set of supported languages (English, French, German, Chines
 
 ---
 
-## Step 11 · Timezone
+## Step 9 · Timezone
 
 Select your **timezone** from the full list (for example `Europe/Paris`, `America/New_York`, `Asia/Tokyo`). This sets your clock and is used for:
 
