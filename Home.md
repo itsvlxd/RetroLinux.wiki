@@ -47,7 +47,17 @@ New to RetroLinux? Start here.
 
 | Page | What it covers |
 |------|----------------|
-| [Installation](Installation) | The full guided install from the live ISO, step by step — including what every installer step actually does |
+| [Installation](Installation) | The full guided install from the live ISO — index of all steps |
+| [Installation Basics](Installation-Basics) | Install type, release branch, and ricing mode |
+| [User Accounts](Installation-Accounts) | User account, root password, and hostname |
+| [Localization](Installation-Localization) | Keyboard layout, system language, and timezone |
+| [Display](Installation-Display) | Aspect ratio and resolution |
+| [Storage & Encryption](Installation-Storage) | Disk selection and LUKS encryption |
+| [Kernel & Bootloader](Installation-Kernel-Boot) | Kernel and GRUB theme, resolution, OS prober, snapshots, timeout |
+| [Network & Mirrors](Installation-Network) | Mirror regions and connectivity check |
+| [Services](Installation-Services) | Bluetooth, fingerprint, printing, and SSH |
+| [Software Choices](Installation-Software) | AUR helper, editor, file manager, and browser |
+| [Config & After](Installation-Config) | Writing the config, review, archinstall, chroot, first boot |
 | [First Boot](First-Boot) | What happens the first time you log in: `retro --load`, `retro --setup`, modules, drivers, keyring |
 | [Updates & Rollbacks](Updates-and-Rollbacks) | Keeping the system up to date with `retro --update`, and rolling back with Timeshift snapshots from GRUB |
 | [FAQ](FAQ) | Frequently asked questions from the community |

@@ -1,0 +1,52 @@
+# Installation Basics
+
+The first three questions are about the *shape* of your installation: how much gets installed, which release you run, and who owns your configuration.
+
+---
+
+## Step 1 · Installation type
+
+The installer asks whether you want a **Complete** or **Minimal** install.
+
+- **Complete install** — installs all available modules: desktop tools, utilities, themes, wallpapers, and full system integration. Best for new setups where you want everything ready to go.
+- **Minimal install** — installs only the core system: essential services, package management, and basic desktop functionality. A lightweight starting point if you prefer to add things yourself later.
+
+> Both install the exact same base system. The only difference is which optional modules get included on top.
+
+<!-- SCREENSHOT: installation type selection screen -->
+
+---
+
+## Step 2 · Release branch
+
+Next, pick which branch of RetroLinux you want to run:
+
+- **Stable (`main`)** — tested, stable releases only. Best for everyday use.
+- **Rolling (`develop`)** — the latest development changes, updated continuously. Best for testing and for following along while RetroLinux is in active development.
+
+> [!NOTE]
+> While RetroLinux is still in early development, `develop` is the recommended choice. Once stable releases ship, `main` becomes the everyday option.
+
+Your choice is saved as the `RETRO_BRANCH` variable and used later when the RetroLinux repo is deployed to `/opt/retrolinux`.
+
+<!-- SCREENSHOT: release branch selection screen -->
+
+---
+
+## Step 3 · Ricing mode
+
+This controls how your desktop configuration is managed after install:
+
+- **Managed mode (recommended)** — your config files are **symlinks** to the RetroLinux repository. You customize via `retro` CLI variables and the Settings app, and updates flow straight into your configs.
+- **Manual mode** — config files are **copied** to your system. You edit them freely, and updates will never overwrite your changes. You manage your own customizations.
+
+> The mental model: *Managed* = the repo owns your config; *Manual* = you own it.
+
+<!-- SCREENSHOT: ricing mode selection screen -->
+
+---
+
+## Related
+
+- [User Accounts](Installation-Accounts) — the next steps
+- [Theming](../Theming) — what managed/manual ricing means once you're installed
