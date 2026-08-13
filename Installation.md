@@ -19,7 +19,7 @@ Installing RetroLinux is split into three stages. Understanding this up front ma
 
 | Stage | When it runs | What it does |
 |-------|--------------|--------------|
-| **1 · Live ISO setup** | While booted into the USB | `retroinstall` asks 25 questions, then runs `archinstall` to build the base system |
+| **1 · Live ISO setup** | While booted into the USB | `retroinstall` walks through 25 steps (some asking several questions), then runs `archinstall` to build the base system |
 | **2 · Chroot post-install** | Right after `archinstall` finishes | Runs inside the freshly-installed system: repo deploy, packages, network, AUR helper |
 | **3 · First boot** | Your very first login | Applies modules, drivers, wallpaper, theme, GRUB, Timeshift and reboots |
 
@@ -59,7 +59,14 @@ Before you start, make sure you have:
 
 ## Booting the ISO
 
-Flash the ISO to your USB drive (e.g. with `dd`, `balenaEtcher`, or `Rufus`), boot from it, and `retroinstall` starts automatically. If you ever exit it (for example with `Ctrl+C`), just run `retroinstall` again — your answers so far are saved, and it resumes exactly where you left off.
+Flash the ISO to your USB drive, then boot from it. Any of these work:
+
+- **`dd`** — `dd if=retrolinux.iso of=/dev/sdX bs=4M status=progress oflag=sync` (make sure `/dev/sdX` is your USB drive!)
+- **balenaEtcher** — the graphical, cross-platform writer
+- **Rufus** — the classic Windows writer
+- **Ventoy** — drop the ISO onto a Ventoy stick and boot it; RetroLinux supports Ventoy, so you can keep multiple ISOs on one drive and pick this one from the Ventoy menu
+
+`retroinstall` starts automatically when you boot. If you ever exit it (for example with `Ctrl+C`), just run `retroinstall` again — your answers so far are saved, and it resumes exactly where you left off.
 
 You can also run it in **debug mode**, which pauses after every step and shows you what is happening behind the scenes:
 
