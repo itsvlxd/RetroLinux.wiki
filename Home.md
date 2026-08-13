@@ -1,8 +1,41 @@
-# Welcome to the RetroLinux Wiki!
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/itsvlxd/RetroLinux/develop/assets/logo-main-transparent-bg.png" alt="RetroLinux" width="500">
+<p align="center" style="vertical-align: middle">
+  <img src="https://raw.githubusercontent.com/itsvlxd/RetroLinux/develop/assets/logo-palm-transparent-bg.png" alt="Logo" width="120" style="margin-right: 2px; vertical-align: middle">
+  <img src="https://raw.githubusercontent.com/itsvlxd/RetroLinux/develop/assets/logo-main-transparent-bg.png" alt="Logo" width="500" style="margin-right: 2px; vertical-align: middle">
+  <img src="https://raw.githubusercontent.com/itsvlxd/RetroLinux/develop/assets/logo-palm-transparent-bg.png" alt="Logo" width="120" style="vertical-align: middle">
+</p> 
 
-**Arch. Retro. Neon.** RetroLinux is a complete Arch-based distribution that turns your desktop into a retro-future masterpiece — driven entirely by one command: `retro`.
+**Arch. Retro. Neon.** A complete Arch-based distribution that turns your desktop into a retro-future masterpiece.
+
+<p align="center">
+  <img alt="Guided Installer" src="https://img.shields.io/badge/Guided%20Installer-F93BF3?style=for-the-badge">
+  <img alt="Full Ricing CLI" src="https://img.shields.io/badge/Full%20Ricing%20CLI-FA8AF4?style=for-the-badge">
+  <img alt="Desktop GUI" src="https://img.shields.io/badge/Desktop%20GUI-F93BF3?style=for-the-badge">
+  <img alt="QML Shell" src="https://img.shields.io/badge/QML%20Shell-FA8AF4?style=for-the-badge">
+  <img alt="Live Event Daemon" src="https://img.shields.io/badge/Live%20Event%20Daemon-F93BF3?style=for-the-badge">
+</p>
+
+</div>
+
+<p align="center">
+  <a href="https://github.com/itsvlxd/RetroLinux/releases"><img alt="Releases" src="https://img.shields.io/github/v/release/itsvlxd/RetroLinux?style=for-the-badge&labelColor=0a0a0a&color=F93BF3"></a>
+  <a href="https://github.com/itsvlxd/RetroLinux/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/itsvlxd/RetroLinux?style=for-the-badge&labelColor=0a0a0a&color=FA8AF4"></a>
+  <a href="https://github.com/itsvlxd/RetroLinux/blob/develop/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-GPL--3.0-0a0a0a?style=for-the-badge&labelColor=0a0a0a&color=F93BF3"></a>
+  <a href="https://github.com/itsvlxd/RetroLinux/pulls"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-0a0a0a?style=for-the-badge&labelColor=0a0a0a&color=FA8AF4"></a>
+</p>
+
+<p align="center">
+  <img alt="Hyprland" src="https://img.shields.io/badge/Hyprland-0a0a0a?style=flat&logo=hyprland&logoColor=FA8AF4&color=1a0d24">
+  <img alt="Wayland" src="https://img.shields.io/badge/Wayland-0a0a0a?style=flat&logo=wayland&logoColor=FA8AF4&color=1a0d24">
+  <img alt="GTK4" src="https://img.shields.io/badge/GTK4-0a0a0a?style=flat&logo=gtk&logoColor=FA8AF4&color=1a0d24">
+  <img alt="Lua" src="https://img.shields.io/badge/Lua-0a0a0a?style=flat&logo=lua&logoColor=FA8AF4&color=1a0d24">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0a0a0a?style=flat&logo=python&logoColor=F93BF3&color=1a0d24">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0a0a0a?style=flat&logo=javascript&logoColor=F93BF3&color=1a0d24">
+  <img alt="Shell" src="https://img.shields.io/badge/Shell-0a0a0a?style=flat&logo=shell&logoColor=FA8AF4&color=1a0d24">
+</p>
+
+---
 
 This wiki is written in the same spirit as the [Arch Wiki](https://wiki.archlinux.org/): plain language, deep explanations, and step-by-step guidance for everyone from complete beginners to advanced users. If you are new to Linux or Arch, do not worry — every page explains *what* a thing is, *why* it works the way it does, and *how* to use it, before showing you commands.
 
