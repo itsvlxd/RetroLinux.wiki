@@ -1,6 +1,17 @@
-**📖 Getting Started**
+<details open>
+<summary><b>📖 Getting Started</b></summary>
+
 - [Home](Home)
 - [Installation](Installation)
+- [First Boot](First-Boot)
+- [Updates & Rollbacks](Updates-and-Rollbacks)
+- [FAQ](FAQ)
+
+</details>
+
+<details>
+<summary><b>🛠️ Installation Steps</b></summary>
+
 - [Installation Basics](Installation-Basics)
 - [User Accounts](Installation-Accounts)
 - [Localization](Installation-Localization)
@@ -11,25 +22,57 @@
 - [Services](Installation-Services)
 - [Software Choices](Installation-Software)
 - [Config & After](Installation-Config)
-- [First Boot](First-Boot)
-- [Updates & Rollbacks](Updates-and-Rollbacks)
-- [FAQ](FAQ)
 
-**🧰 The `retro` Command**
+</details>
+
+<details>
+<summary><b>🧰 CLI Overview</b></summary>
+
 - [CLI Overview](CLI-Overview)
+- [Variables](cli-variable)
+- [Services](cli-service)
+- [Logs](cli-log)
+- [Cleanup](cli-cleanup)
+- [App Manager](cli-app)
+- [XDG & Defaults](cli-xdg)
+- [Window Rules](cli-window)
+
+</details>
+
+<details>
+<summary><b>💻 System & Hardware</b></summary>
+
 - [System tools](cli-system)
-- [Audio (PipeWire)](cli-audio)
-- [Network & Wi-Fi](cli-network)
-- [Bluetooth](cli-bluetooth)
+- [Hardware & Drivers](Hardware-Support)
 - [Display & Monitors](cli-display)
 - [Input & Keybinds](cli-input)
-- [Hardware & Drivers](Hardware-Support)
 - [Battery](cli-battery)
 - [Power Management](cli-power)
 - [Fans & Cooling](cli-fans)
+
+</details>
+
+<details>
+<summary><b>🌐 Network & Devices</b></summary>
+
+- [Audio (PipeWire)](cli-audio)
+- [Network & Wi-Fi](cli-network)
+- [Bluetooth](cli-bluetooth)
+
+</details>
+
+<details>
+<summary><b>💾 Storage & Boot</b></summary>
+
 - [Disk & Storage](cli-disk)
 - [Timeshift Backups](cli-timeshift)
 - [GRUB Bootloader](Bootloader-GRUB)
+
+</details>
+
+<details>
+<summary><b>🔒 Security</b></summary>
+
 - [Firewall](cli-firewall)
 - [SSH](cli-ssh)
 - [Users](cli-users)
@@ -37,22 +80,30 @@
 - [Keyring](cli-keyring)
 - [PolicyKit](cli-polkit)
 - [Bitwarden](cli-bitwarden)
+
+</details>
+
+<details>
+<summary><b>🎨 Look & Feel</b></summary>
+
 - [Theming](Theming)
 - [Fonts](cli-font)
 - [Wallpapers](Wallpapers)
 - [RetroShell](RetroShell)
-- [Cleanup](cli-cleanup)
-- [Logs](cli-log)
-- [Services](cli-service)
-- [Daemon & Watchers](Daemon-&-Watchers)
-- [App Manager](cli-app)
-- [XDG & Defaults](cli-xdg)
-- [Window Rules](cli-window)
-- [Variables](cli-variable)
 
-**🖥️ Settings GUI**
+</details>
+
+<details>
+<summary><b>🖥️ Settings GUI</b></summary>
+
 - [Settings Overview](Settings-Overview)
 - [Settings Pages](Settings-Pages)
 
-**🤝 Contributing**
+</details>
+
+<details>
+<summary><b>🤝 Contributing</b></summary>
+
 - [Contributing](Contributing)
+
+</details>

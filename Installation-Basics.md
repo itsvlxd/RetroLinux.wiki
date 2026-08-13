@@ -22,10 +22,10 @@ The installer asks whether you want a **Complete** or **Minimal** install.
 Next, pick which branch of RetroLinux you want to run:
 
 - **Stable (`main`)** — tested, stable releases only. Best for everyday use.
-- **Rolling (`develop`)** — the latest development changes, updated continuously. Best for testing and for following along while RetroLinux is in active development.
+- **Rolling (`develop`)** — the latest development changes, updated continuously. Best for testing and for following along with active development.
 
 > [!NOTE]
-> While RetroLinux is still in early development, `develop` is the recommended choice. Once stable releases ship, `main` becomes the everyday option.
+> Stable releases ship on `main` and are the recommended choice for everyday use. Choose `develop` if you want the newest changes as soon as they land, at the cost of occasionally running into rough edges.
 
 Your choice is saved as the `RETRO_BRANCH` variable and used later when the RetroLinux repo is deployed to `/opt/retrolinux`.
 
