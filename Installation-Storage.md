@@ -4,24 +4,6 @@ These two steps decide **where** RetroLinux goes (which disk) and **how** it pro
 
 ---
 
-## What is LUKS?
-
-**LUKS** (Linux Unified Key Setup) is the standard for **disk encryption** on Linux. If your laptop or drive is lost or stolen, an attacker cannot read your files without the password — the data is scrambled and only decryptable with the right key.
-
-Here is how it works in plain terms:
-
-- **Encryption happens at the block level.** LUKS wraps the whole disk (or partition) in an encrypted container. Everything written to it is scrambled on the fly, so the filesystem inside (here, BTRFS) stores only ciphertext. You cannot see file names, sizes, or contents without unlocking it first.
-- **One password unlocks it, but it is not the key itself.** When you set the LUKS password, the installer generates a random master key and encrypts that key *with* your password. This is why changing your password later is instant — it only re-encrypts the master key, not the whole disk.
-- **It layers cleanly with BTRFS.** Encryption happens *below* the filesystem: LUKS wraps the disk, BTRFS lives inside the unlocked container. That means you still get BTRFS snapshots, compression, and Timeshift rollbacks *on top of* full-disk encryption — the best of both.
-- **You unlock it at boot.** After GRUB loads, you type your LUKS password before the system starts. Only then is the disk decrypted and the OS booted. If you forget it, the data stays locked.
-
-Because the encryption key is derived from your password, its strength depends on both the password *and* how long key derivation takes — that is exactly what the **iteration time** setting below controls.
-
-> [!TIP]
-> Want the deep dive? The [Arch Wiki LUKS article](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system) covers the cryptsetup flow, key slots, and everything else in detail.
-
----
-
 ## Step 11 · Disk selection
 
 This is the most important step. You pick **which disk to install RetroLinux onto**.
@@ -44,6 +26,22 @@ The disk name is stored as `DISK_SELECTED` (for example `/dev/sda`) and used by 
 ## Step 12 · Disk encryption (LUKS)
 
 You can enable **LUKS encryption** to protect your data at rest, if your laptop is stolen, the drive contents stay unreadable without the password.
+
+### What is LUKS?
+
+**LUKS** (Linux Unified Key Setup) is the standard for **disk encryption** on Linux. If your laptop or drive is lost or stolen, an attacker cannot read your files without the password — the data is scrambled and only decryptable with the right key.
+
+Here is how it works in plain terms:
+
+- **Encryption happens at the block level.** LUKS wraps the whole disk (or partition) in an encrypted container. Everything written to it is scrambled on the fly, so the filesystem inside (here, BTRFS) stores only ciphertext. You cannot see file names, sizes, or contents without unlocking it first.
+- **One password unlocks it, but it is not the key itself.** When you set the LUKS password, the installer generates a random master key and encrypts that key *with* your password. This is why changing your password later is instant — it only re-encrypts the master key, not the whole disk.
+- **It layers cleanly with BTRFS.** Encryption happens *below* the filesystem: LUKS wraps the disk, BTRFS lives inside the unlocked container. That means you still get BTRFS snapshots, compression, and Timeshift rollbacks *on top of* full-disk encryption — the best of both.
+- **You unlock it at boot.** After GRUB loads, you type your LUKS password before the system starts. Only then is the disk decrypted and the OS booted. If you forget it, the data stays locked.
+
+Because the encryption key is derived from your password, its strength depends on both the password *and* how long key derivation takes — that is exactly what the **iteration time** setting below controls.
+
+> [!TIP]
+> Want the deep dive? The [Arch Wiki LUKS article](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system) covers the cryptsetup flow, key slots, and everything else in detail.
 
 ### Enable or skip
 
