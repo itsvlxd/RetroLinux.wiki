@@ -59,4 +59,4 @@ The list comes straight from `timedatectl list-timezones`, so whatever region yo
 ## Related
 
 - [Display](Installation-Display) — the next steps
-- [Mirrors & Network](Installation-Network) — where packages come from
+- [Mirror Regions](Installation-Mirrors) — where packages come from

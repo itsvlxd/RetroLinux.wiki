@@ -34,9 +34,10 @@ Installing RetroLinux is split into three stages. Understanding this up front ma
 | [Display](Installation-Display) | Aspect ratio · resolution |
 | [Storage & Encryption](Installation-Storage) | Disk selection · LUKS encryption |
 | [Kernel & Bootloader](Installation-Kernel-Boot) | Kernel · GRUB theme, resolution, OS prober, snapshots, timeout |
-| [Network & Mirrors](Installation-Network) | Mirror regions · custom mirror · connectivity check |
+| [Mirror Regions](Installation-Mirrors) | Mirror regions · custom mirror |
 | [Services](Installation-Services) | Bluetooth · fingerprint · printing · SSH |
 | [Software Choices](Installation-Software) | AUR helper · editor · file manager · browser |
+| [Network Setup](Installation-Network) | Network type · WiFi · Ethernet |
 | [Config & After](Installation-Config) | Writing the config · review · archinstall · chroot · first boot |
 
 ---

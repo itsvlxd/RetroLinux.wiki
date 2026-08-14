@@ -63,5 +63,6 @@ Your choice is stored as `BROWSER_CHOICE` and set as the default XDG browser on 
 
 ## Related
 
+- [Network Setup](Installation-Network) — the next step
 - [Config & After](Installation-Config) — the final step and what happens next
 - [App Manager](../cli-app) — managing applications after install

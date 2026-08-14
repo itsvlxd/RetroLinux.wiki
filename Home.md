@@ -54,9 +54,10 @@ New to RetroLinux? Start here.
 | [Display](Installation-Display) | Aspect ratio and resolution |
 | [Storage & Encryption](Installation-Storage) | Disk selection and LUKS encryption |
 | [Kernel & Bootloader](Installation-Kernel-Boot) | Kernel and GRUB theme, resolution, OS prober, snapshots, timeout |
-| [Network & Mirrors](Installation-Network) | Mirror regions and connectivity check |
+| [Mirror Regions](Installation-Mirrors) | Mirror regions and custom mirror |
 | [Services](Installation-Services) | Bluetooth, fingerprint, printing, and SSH |
 | [Software Choices](Installation-Software) | AUR helper, editor, file manager, and browser |
+| [Network Setup](Installation-Network) | Network type, WiFi, and Ethernet |
 | [Config & After](Installation-Config) | Writing the config, review, archinstall, chroot, first boot |
 | [First Boot](First-Boot) | What happens the first time you log in: `retro --load`, `retro --setup`, modules, drivers, keyring |
 | [Updates & Rollbacks](Updates-and-Rollbacks) | Keeping the system up to date with `retro --update`, and rolling back with Timeshift snapshots from GRUB |

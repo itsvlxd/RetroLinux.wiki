@@ -18,9 +18,10 @@
 - [Display](Installation-Display)
 - [Storage & Encryption](Installation-Storage)
 - [Kernel & Bootloader](Installation-Kernel-Boot)
-- [Network & Mirrors](Installation-Network)
+- [Mirror Regions](Installation-Mirrors)
 - [Services](Installation-Services)
 - [Software Choices](Installation-Software)
+- [Network Setup](Installation-Network)
 - [Config & After](Installation-Config)
 
 </details>
