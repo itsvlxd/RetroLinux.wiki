@@ -11,6 +11,8 @@ This is the most important step. You pick **which disk to install RetroLinux ont
 - The installer lists all available disks with their size.
 - Select one; if the disk already has partitions, you get a clear warning: **all data on this disk will be ERASED** to set up BTRFS. You must confirm "I understand, continue".
 
+<img src="assets/installation-select-install-disk.png" width="800" alt="Disk selection" style="border-radius: 12px;">
+
 ### What is BTRFS?
 
 <div style="border: 1px solid rgba(249, 59, 243, 0.5); border-radius: 12px; padding: 16px 20px; background-color: rgba(249, 59, 243, 0.06); margin: 12px 0;">
@@ -34,12 +36,11 @@ The installer splits the disk into **subvolumes** (`@`, `@home`, `@log`, `@pkg`)
 > [!WARNING]
 > **This step erases everything on the selected disk.** Double-check the disk name and size before confirming. There is no undo.
 
+<img src="assets/installation-select-install-disk-wipe-confirm.png" width="800" alt="Disk wipe confirmation" style="border-radius: 12px;">
+
 If you decline the wipe confirmation, the installer goes back so you can pick a different disk.
 
 The disk name is stored as `DISK_SELECTED` (for example `/dev/sda`) and used by the configuration step to build the partition layout.
-
-<img src="assets/installation-select-install-disk.png" width="800" alt="Disk selection" style="border-radius: 12px;">
-<img src="assets/installation-select-install-disk-wipe-confirm.png" width="800" alt="Disk wipe confirmation" style="border-radius: 12px;">
 
 ---
 
