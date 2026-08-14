@@ -15,23 +15,21 @@ This is the most important step. You pick **which disk to install RetroLinux ont
 
 ### What is BTRFS?
 
-<div style="border: 1px solid rgba(249, 59, 243, 0.5); border-radius: 12px; padding: 16px 20px; background-color: rgba(249, 59, 243, 0.06); margin: 12px 0;">
-
-RetroLinux installs on **BTRFS**, the default filesystem. If you are coming from Windows (`NTFS`) or a plain Linux setup (`ext4`), here is what that means in plain terms.
-
-A filesystem is how your disk stores files. BTRFS is a modern, copy-on-write filesystem that RetroLinux uses because it is:
-
-- **Fast** — data is compressed on the fly with `zstd`, so it writes less and reads faster on most disks.
-- **Reliable** — checksums every block, so silent data corruption is detected and reported instead of going unnoticed.
-- **Snapshot-friendly** — BTRFS snapshots are instant and take almost no extra space. This is what powers **Timeshift**: RetroLinux takes automatic snapshots and puts them right in the GRUB boot menu, so if you ever break something you can boot straight into a previous working state and roll back.
-- **Encryption-friendly** — it layers cleanly with LUKS encryption, so you get the safety of encryption *and* snapshots at the same time.
-
-The installer splits the disk into **subvolumes** (`@`, `@home`, `@log`, `@pkg`) — separate folders with their own mount points, which makes rollbacks and backups much cleaner. Everything happens automatically during install; you do not need to know any of this to use it.
-
-> [!TIP]
+> [!NOTE]
+> ### What is BTRFS?
+>
+> RetroLinux installs on **BTRFS**, the default filesystem. If you are coming from Windows (`NTFS`) or a plain Linux setup (`ext4`), here is what that means in plain terms.
+>
+> A filesystem is how your disk stores files. BTRFS is a modern, copy-on-write filesystem that RetroLinux uses because it is:
+>
+> - **Fast** — data is compressed on the fly with `zstd`, so it writes less and reads faster on most disks.
+> - **Reliable** — checksums every block, so silent data corruption is detected and reported instead of going unnoticed.
+> - **Snapshot-friendly** — BTRFS snapshots are instant and take almost no extra space. This is what powers **Timeshift**: RetroLinux takes automatic snapshots and puts them right in the GRUB boot menu, so if you ever break something you can boot straight into a previous working state and roll back.
+> - **Encryption-friendly** — it layers cleanly with LUKS encryption, so you get the safety of encryption *and* snapshots at the same time.
+>
+> The installer splits the disk into **subvolumes** (`@`, `@home`, `@log`, `@pkg`) — separate folders with their own mount points, which makes rollbacks and backups much cleaner. Everything happens automatically during install; you do not need to know any of this to use it.
+>
 > Want the deep dive? The [Arch Wiki BTRFS article](https://wiki.archlinux.org/title/Btrfs) covers subvolumes, snapshots, compression, and everything else in detail.
-
-</div>
 
 > [!WARNING]
 > **This step erases everything on the selected disk.** Double-check the disk name and size before confirming. There is no undo.
@@ -50,23 +48,21 @@ You can enable **LUKS encryption** to protect your data at rest, if your laptop 
 
 ### What is LUKS?
 
-<div style="border: 1px solid rgba(249, 59, 243, 0.5); border-radius: 12px; padding: 16px 20px; background-color: rgba(249, 59, 243, 0.06); margin: 12px 0;">
-
-**LUKS** (Linux Unified Key Setup) is the standard for **disk encryption** on Linux. If your laptop or drive is lost or stolen, an attacker cannot read your files without the password — the data is scrambled and only decryptable with the right key.
-
-Here is how it works in plain terms:
-
-- **Encryption happens at the block level.** LUKS wraps the whole disk (or partition) in an encrypted container. Everything written to it is scrambled on the fly, so the filesystem inside (here, BTRFS) stores only ciphertext. You cannot see file names, sizes, or contents without unlocking it first.
-- **One password unlocks it, but it is not the key itself.** When you set the LUKS password, the installer generates a random master key and encrypts that key *with* your password. This is why changing your password later is instant — it only re-encrypts the master key, not the whole disk.
-- **It layers cleanly with BTRFS.** Encryption happens *below* the filesystem: LUKS wraps the disk, BTRFS lives inside the unlocked container. That means you still get BTRFS snapshots, compression, and Timeshift rollbacks *on top of* full-disk encryption — the best of both.
-- **You unlock it at boot.** After GRUB loads, you type your LUKS password before the system starts. Only then is the disk decrypted and the OS booted. If you forget it, the data stays locked.
-
-Because the encryption key is derived from your password, its strength depends on both the password *and* how long key derivation takes — that is exactly what the **iteration time** setting below controls.
-
-> [!TIP]
+> [!NOTE]
+> ### What is LUKS?
+>
+> **LUKS** (Linux Unified Key Setup) is the standard for **disk encryption** on Linux. If your laptop or drive is lost or stolen, an attacker cannot read your files without the password — the data is scrambled and only decryptable with the right key.
+>
+> Here is how it works in plain terms:
+>
+> - **Encryption happens at the block level.** LUKS wraps the whole disk (or partition) in an encrypted container. Everything written to it is scrambled on the fly, so the filesystem inside (here, BTRFS) stores only ciphertext. You cannot see file names, sizes, or contents without unlocking it first.
+> - **One password unlocks it, but it is not the key itself.** When you set the LUKS password, the installer generates a random master key and encrypts that key *with* your password. This is why changing your password later is instant — it only re-encrypts the master key, not the whole disk.
+> - **It layers cleanly with BTRFS.** Encryption happens *below* the filesystem: LUKS wraps the disk, BTRFS lives inside the unlocked container. That means you still get BTRFS snapshots, compression, and Timeshift rollbacks *on top of* full-disk encryption — the best of both.
+> - **You unlock it at boot.** After GRUB loads, you type your LUKS password before the system starts. Only then is the disk decrypted and the OS booted. If you forget it, the data stays locked.
+>
+> Because the encryption key is derived from your password, its strength depends on both the password *and* how long key derivation takes — that is exactly what the **iteration time** setting below controls.
+>
 > Want the deep dive? The [Arch Wiki LUKS article](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system) covers the cryptsetup flow, key slots, and everything else in detail.
-
-</div>
 
 ### Enable or skip
 
