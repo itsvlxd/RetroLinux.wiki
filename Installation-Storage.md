@@ -13,6 +13,8 @@ This is the most important step. You pick **which disk to install RetroLinux ont
 
 ### What is BTRFS?
 
+<div style="border: 1px solid rgba(249, 59, 243, 0.5); border-radius: 12px; padding: 16px 20px; background-color: rgba(249, 59, 243, 0.06); margin: 12px 0;">
+
 RetroLinux installs on **BTRFS**, the default filesystem. If you are coming from Windows (`NTFS`) or a plain Linux setup (`ext4`), here is what that means in plain terms.
 
 A filesystem is how your disk stores files. BTRFS is a modern, copy-on-write filesystem that RetroLinux uses because it is:
@@ -26,6 +28,8 @@ The installer splits the disk into **subvolumes** (`@`, `@home`, `@log`, `@pkg`)
 
 > [!TIP]
 > Want the deep dive? The [Arch Wiki BTRFS article](https://wiki.archlinux.org/title/Btrfs) covers subvolumes, snapshots, compression, and everything else in detail.
+
+</div>
 
 > [!WARNING]
 > **This step erases everything on the selected disk.** Double-check the disk name and size before confirming. There is no undo.
@@ -45,6 +49,8 @@ You can enable **LUKS encryption** to protect your data at rest, if your laptop 
 
 ### What is LUKS?
 
+<div style="border: 1px solid rgba(249, 59, 243, 0.5); border-radius: 12px; padding: 16px 20px; background-color: rgba(249, 59, 243, 0.06); margin: 12px 0;">
+
 **LUKS** (Linux Unified Key Setup) is the standard for **disk encryption** on Linux. If your laptop or drive is lost or stolen, an attacker cannot read your files without the password — the data is scrambled and only decryptable with the right key.
 
 Here is how it works in plain terms:
@@ -58,6 +64,8 @@ Because the encryption key is derived from your password, its strength depends o
 
 > [!TIP]
 > Want the deep dive? The [Arch Wiki LUKS article](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system) covers the cryptsetup flow, key slots, and everything else in detail.
+
+</div>
 
 ### Enable or skip
 
