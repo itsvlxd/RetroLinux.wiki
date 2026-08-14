@@ -6,7 +6,7 @@ These two steps decide **which Linux kernel** runs and **how the boot menu looks
 
 ## Step 13 · Kernel
 
-Pick the Linux kernel — the core of the operating system:
+Pick the Linux kernel, the core of the operating system:
 
 - **`linux`** — the standard, well-tested kernel. The sensible default for most people.
 - **`linux-lts`** — the long-term-support kernel. Maximum stability and fewer changes, at the cost of newer hardware/features. Good for servers or if you value uptime above all.
@@ -14,7 +14,7 @@ Pick the Linux kernel — the core of the operating system:
 - **`linux-hardened`** — a security-hardened kernel. More defensive, slightly slower.
 
 > [!NOTE]
-> You are not stuck with this choice — you can change the default boot kernel later with `retro grub` or in Settings, and install extra kernels anytime. This step just decides which one is installed first and set as the default.
+> You are not stuck with this choice, you can change the default boot kernel later with `retro grub` or in Settings, and install extra kernels anytime. This step just decides which one is installed first and set as the default.
 
 <img src="assets/installation-select-kernal.png" width="800" alt="Kernel selection" style="border-radius: 12px;">
 
@@ -56,7 +56,7 @@ Whether GRUB detects **other operating systems** installed on your machine (Wind
 
 ### 4. Snapshot boot entries
 
-RetroLinux wires **Timeshift snapshots into GRUB**, so you can boot directly into a previous snapshot from the boot menu — your rollback safety net.
+RetroLinux wires **Timeshift snapshots into GRUB**, so you can boot directly into a previous snapshot from the boot menu, your rollback safety net.
 
 - **Enable (recommended)** — a "RetroLinux Snapshots" submenu appears at boot.
 - **Disable** — no snapshot entries in the menu.

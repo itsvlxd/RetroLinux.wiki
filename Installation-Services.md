@@ -1,6 +1,6 @@
 # Services
 
-These steps enable the background services you may need: **Bluetooth**, **fingerprint**, **printing**, and **SSH**. Each is a simple yes/no (or a few options) — you can change all of them later with the `retro` CLI.
+These steps enable the background services you may need: **Bluetooth**, **fingerprint**, **printing**, and **SSH**. Each is a simple yes/no (or a few options), you can change all of them later with the `retro` CLI.
 
 ---
 
@@ -20,7 +20,7 @@ Enable the **Bluetooth service** if you use Bluetooth headphones, keyboards, mic
 Optionally enable **fingerprint authentication** for login and sudo.
 
 - This requires a fingerprint reader on your hardware.
-- If your hardware has no reader, leave it disabled — it would do nothing useful.
+- If your hardware has no reader, leave it disabled, it would do nothing useful.
 
 > [!NOTE]
 > If enabled, `fprintd` is installed and PAM is configured so you can unlock with your fingerprint once you enroll one.
@@ -34,7 +34,7 @@ Optionally enable **fingerprint authentication** for login and sudo.
 Enable the **CUPS printing service** to connect and manage printers.
 
 - If you own a printer, enable it.
-- If not, skip it — you can enable it later with `retro service` or `retro print`.
+- If not, skip it, you can enable it later with `retro service` or `retro print`.
 
 <img src="assets/installation-setup-cups-printing.png" width="800" alt="CUPS printing service prompt" style="border-radius: 12px;">
 

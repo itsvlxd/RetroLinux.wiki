@@ -16,7 +16,7 @@ This creates the account you will log in with every day.
 
    <img src="assets/installation-setup-user-password.png" width="800" alt="Password input" style="border-radius: 12px;">
 
-3. **Sudo access** — whether your user gets `sudo` (administrator) rights. Enable this unless you have a specific reason not to — almost everything RetroLinux does after install (`retro setup`, `retro --update`, installing packages) needs sudo.
+3. **Sudo access** — whether your user gets `sudo` (administrator) rights. Enable this unless you have a specific reason not to, almost everything RetroLinux does after install (`retro setup`, `retro --update`, installing packages) needs sudo.
 
    <img src="assets/installation-setup-user-sudo.png" width="800" alt="Sudo access prompt" style="border-radius: 12px;">
 
@@ -24,13 +24,13 @@ This creates the account you will log in with every day.
 
 ## Step 5 · Root password
 
-The **root** account is the system administrator account — the most powerful account on the machine. You have two choices:
+The **root** account is the system administrator account, the most powerful account on the machine. You have two choices:
 
 - **Use the same password as your user** — convenient, but less secure. If an attacker gets your user password, they also have root.
 - **Enter a different root password** — recommended. Keep this one safe; you need it for emergency recovery (for example booting into single-user mode or repairing the system).
 
 > [!TIP]
-> On a normal day you will almost never type the root password directly — you use `sudo` with your user password instead. The root password is your emergency key.
+> On a normal day you will almost never type the root password directly, you use `sudo` with your user password instead. The root password is your emergency key.
 
 <img src="assets/installation-setup-user-root-pwd.png" width="800" alt="Root password prompt" style="border-radius: 12px;">
 
@@ -38,7 +38,7 @@ The **root** account is the system administrator account — the most powerful a
 
 ## Step 6 · Hostname
 
-The **hostname** is your computer's name on the network — what other machines call it, and what your terminal prompt shows. The default is `retrolinux`.
+The **hostname** is your computer's name on the network, what other machines call it, and what your terminal prompt shows. The default is `retrolinux`.
 
 You can pick anything you like, but stick to letters, numbers, dashes, and underscores (for example `my-laptop`, `gaming-rig`, `retro-pc`). It is used for SSH, network discovery, and logs.
 

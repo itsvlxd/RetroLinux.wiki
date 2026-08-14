@@ -25,7 +25,7 @@ The disk name is stored as `DISK_SELECTED` (for example `/dev/sda`) and used by 
 
 ## Step 12 · Disk encryption (LUKS)
 
-You can enable **LUKS encryption** to protect your data at rest — if your laptop is stolen, the drive contents stay unreadable without the password.
+You can enable **LUKS encryption** to protect your data at rest, if your laptop is stolen, the drive contents stay unreadable without the password.
 
 ### Enable or skip
 

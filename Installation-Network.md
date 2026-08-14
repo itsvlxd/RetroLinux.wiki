@@ -1,6 +1,6 @@
 # Network & Mirrors
 
-These two steps make sure your system can **reach the internet** during and after installation — both where packages come from (mirrors) and how you connect (network).
+These two steps make sure your system can **reach the internet** during and after installation, both where packages come from (mirrors) and how you connect (network).
 
 ---
 
@@ -41,7 +41,7 @@ The installer first asks which type of connection you want to use:
 Your choice is stored as `NETWORK_TYPE` (`WiFi` or `Ethernet`) with the `WIFI_SSID` (and password), and reused by the chroot post-install stage to connect the freshly-installed system.
 
 > [!NOTE]
-> A working internet connection is required — without it the installer cannot download packages or set up the AUR helper.
+> A working internet connection is required, without it the installer cannot download packages or set up the AUR helper.
 
 <img src="assets/installation-select-network-type.png" width="800" alt="Network type selection" style="border-radius: 12px;">
 <img src="assets/installation-select-network-wifi.png" width="800" alt="Wi-Fi network selection" style="border-radius: 12px;">

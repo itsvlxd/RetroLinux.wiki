@@ -1,6 +1,6 @@
 # Localization
 
-Localization means making the system speak *your* language and layout — your keyboard, your language, and your timezone. These three steps set it all up.
+Localization means making the system speak *your* language and layout, your keyboard, your language, and your timezone. These three steps set it all up.
 
 ---
 
@@ -35,7 +35,7 @@ Choose the system language. This sets your **locale**, which controls:
 - Date, time, and number formatting
 - Collation and sorting order
 
-The list is the full set of supported languages (English, French, German, Chinese, and many more). Your choice is stored as `<language>.UTF-8` — for example `en_US.UTF-8` — and passed to `archinstall` for the installed system.
+The list is the full set of supported languages (English, French, German, Chinese, and many more). Your choice is stored as `<language>.UTF-8`, for example `en_US.UTF-8`, and passed to `archinstall` for the installed system.
 
 <img src="assets/installation-setup-system-lang.png" width="800" alt="Language selection filter" style="border-radius: 12px;">
 

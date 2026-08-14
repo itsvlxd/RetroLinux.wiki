@@ -25,7 +25,7 @@ The generated configs also pin down:
 - Whether your user gets sudo
 
 > [!TIP]
-> Run the installer with `retroinstall dry` to print these two JSON files and exit without installing — handy for inspecting exactly what will be built.
+> Run the installer with `retroinstall dry` to print these two JSON files and exit without installing, handy for inspecting exactly what will be built.
 
 <!-- SCREENSHOT: final configuration write / validation -->
 
@@ -33,7 +33,7 @@ The generated configs also pin down:
 
 ## Review & confirm
 
-Once all 25 steps are done, the installer shows a **summary table** of everything you chose — install type, release branch, username, passwords (masked as dots), hostname, display, sudo access, keyboard, language, mirrors, timezone, disk, LUKS encryption, kernel, bootloader, Bluetooth, printing, SSH, AUR helper, editor, file manager, browser, and network.
+Once all 25 steps are done, the installer shows a **summary table** of everything you chose, install type, release branch, username, passwords (masked as dots), hostname, display, sudo access, keyboard, language, mirrors, timezone, disk, LUKS encryption, kernel, bootloader, Bluetooth, printing, SSH, AUR helper, editor, file manager, browser, and network.
 
 Review it carefully. You can either:
 
@@ -93,7 +93,7 @@ The installer reboots and tells you to remove the USB drive. On your **first log
 - **Timeshift** — snapshots configured from your disk
 - **RetroShell** — the desktop shell starts
 
-The process is **resilient**: if it is interrupted or the system loses power, the next boot rolls back and restarts the post-install cleanly — no data loss or corruption.
+The process is **resilient**: if it is interrupted or the system loses power, the next boot rolls back and restarts the post-install cleanly, no data loss or corruption.
 
 <!-- SCREENSHOT: first boot setup progress -->
 

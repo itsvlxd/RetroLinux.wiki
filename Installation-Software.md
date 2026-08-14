@@ -6,7 +6,7 @@ These four steps pick the everyday applications that come preinstalled: an **AUR
 
 ## Step 20 · AUR helper
 
-The **AUR** (Arch User Repository) is where community packages live — millions of packages not in the official repos. The installer picks your AUR helper:
+The **AUR** (Arch User Repository) is where community packages live, millions of packages not in the official repos. The installer picks your AUR helper:
 
 - **`yay`** — the most popular AUR helper.
 - **`paru`** — a Rust-based alternative.
