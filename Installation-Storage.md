@@ -11,6 +11,22 @@ This is the most important step. You pick **which disk to install RetroLinux ont
 - The installer lists all available disks with their size.
 - Select one; if the disk already has partitions, you get a clear warning: **all data on this disk will be ERASED** to set up BTRFS. You must confirm "I understand, continue".
 
+### What is BTRFS?
+
+RetroLinux installs on **BTRFS**, the default filesystem. If you are coming from Windows (`NTFS`) or a plain Linux setup (`ext4`), here is what that means in plain terms.
+
+A filesystem is how your disk stores files. BTRFS is a modern, copy-on-write filesystem that RetroLinux uses because it is:
+
+- **Fast** — data is compressed on the fly with `zstd`, so it writes less and reads faster on most disks.
+- **Reliable** — checksums every block, so silent data corruption is detected and reported instead of going unnoticed.
+- **Snapshot-friendly** — BTRFS snapshots are instant and take almost no extra space. This is what powers **Timeshift**: RetroLinux takes automatic snapshots and puts them right in the GRUB boot menu, so if you ever break something you can boot straight into a previous working state and roll back.
+- **Encryption-friendly** — it layers cleanly with LUKS encryption, so you get the safety of encryption *and* snapshots at the same time.
+
+The installer splits the disk into **subvolumes** (`@`, `@home`, `@log`, `@pkg`) — separate folders with their own mount points, which makes rollbacks and backups much cleaner. Everything happens automatically during install; you do not need to know any of this to use it.
+
+> [!TIP]
+> Want the deep dive? The [Arch Wiki BTRFS article](https://wiki.archlinux.org/title/Btrfs) covers subvolumes, snapshots, compression, and everything else in detail.
+
 > [!WARNING]
 > **This step erases everything on the selected disk.** Double-check the disk name and size before confirming. There is no undo.
 
