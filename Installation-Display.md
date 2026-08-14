@@ -41,3 +41,11 @@ Whatever you pick is stored as `BOOT_VIDEO_GRUB` and reused later in the **GRUB*
 
 - [Kernel & Bootloader](Installation-Kernel-Boot) — where this resolution is reused for GRUB
 - [Display & Monitors](../cli-display) — changing resolution after installation
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Localization](Installation-Localization) · **Next →** [Storage & Encryption](Installation-Storage)
+
+[⬆ Back to the Installation overview](Installation)

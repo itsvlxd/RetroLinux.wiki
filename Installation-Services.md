@@ -71,6 +71,13 @@ Enable the **CUPS printing service** to connect and manage printers.
 
 ## Related
 
-- [Software Choices](Installation-Software) — the next steps
 - [Bluetooth](../cli-bluetooth), [Fingerprint](../cli-fingerprint), [SSH](../cli-ssh), [Services](../cli-service)
 - [Arch Wiki: Bluetooth](https://wiki.archlinux.org/title/Bluetooth), [Arch Wiki: CUPS](https://wiki.archlinux.org/title/CUPS), [Arch Wiki: OpenSSH](https://wiki.archlinux.org/title/OpenSSH)
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Mirror Regions](Installation-Mirrors) · **Next →** [Software Choices](Installation-Software)
+
+[⬆ Back to the Installation overview](Installation)

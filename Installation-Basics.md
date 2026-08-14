@@ -48,5 +48,12 @@ This controls how your desktop configuration is managed after install:
 
 ## Related
 
-- [User Accounts](Installation-Accounts) — the next steps
 - [Theming](../Theming) — what managed/manual ricing means once you're installed
+
+---
+
+## Continue the walkthrough
+
+**Next →** [User Accounts](Installation-Accounts)
+
+[⬆ Back to the Installation overview](Installation)

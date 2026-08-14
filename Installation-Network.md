@@ -27,7 +27,14 @@ Your choice is stored as `NETWORK_TYPE` (`WiFi` or `Ethernet`) with the `WIFI_SS
 
 ## Related
 
-- [Software Choices](Installation-Software) — the previous step
 - [Mirror regions](Installation-Mirrors) — where packages come from
 - [Network & Wi-Fi](../cli-network) — managing connections after install
 - [Arch Wiki: Network configuration](https://wiki.archlinux.org/title/Network_configuration)
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Software Choices](Installation-Software) · **Next →** [Config & After](Installation-Config)
+
+[⬆ Back to the Installation overview](Installation)

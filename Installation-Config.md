@@ -109,3 +109,11 @@ You now have a fully installed RetroLinux. Good next steps:
 - [Wallpapers](../Wallpapers) — the collection system
 
 For more background, the [Arch Wiki installation guide](https://wiki.archlinux.org/title/Installation_guide), [BTRFS](https://wiki.archlinux.org/title/Btrfs), and [GRUB](https://wiki.archlinux.org/title/GRUB) pages are excellent references.
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Network Setup](Installation-Network)
+
+[⬆ Back to the Installation overview](Installation)

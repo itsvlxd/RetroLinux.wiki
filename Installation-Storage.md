@@ -100,6 +100,13 @@ Higher values make brute-forcing the password harder, at the cost of a slower bo
 
 ## Related
 
-- [Kernel & Bootloader](Installation-Kernel-Boot) — the next steps
 - [Disk & Storage](../cli-disk) — disks, SMART, mounting after install
 - [Arch Wiki: Data-at-rest encryption](https://wiki.archlinux.org/title/Data-at-rest_encryption)
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Display](Installation-Display) · **Next →** [Kernel & Bootloader](Installation-Kernel-Boot)
+
+[⬆ Back to the Installation overview](Installation)

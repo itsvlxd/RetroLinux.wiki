@@ -32,5 +32,12 @@ Your region and custom URL are stored (`MIRROR_REGIONS`, `CUSTOM_MIRRORS`) and p
 
 ## Related
 
-- [Network setup](Installation-Network) — connecting your machine
 - [Arch Wiki: Mirrors](https://wiki.archlinux.org/title/Mirrors)
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Kernel & Bootloader](Installation-Kernel-Boot) · **Next →** [Services](Installation-Services)
+
+[⬆ Back to the Installation overview](Installation)

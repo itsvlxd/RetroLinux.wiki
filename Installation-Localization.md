@@ -58,5 +58,12 @@ The list comes straight from `timedatectl list-timezones`, so whatever region yo
 
 ## Related
 
-- [Display](Installation-Display) — the next steps
 - [Mirror Regions](Installation-Mirrors) — where packages come from
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [User Accounts](Installation-Accounts) · **Next →** [Display](Installation-Display)
+
+[⬆ Back to the Installation overview](Installation)

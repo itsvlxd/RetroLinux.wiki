@@ -76,6 +76,13 @@ How long GRUB waits before booting the default entry, in seconds (default `10`).
 
 ## Related
 
-- [Mirror Regions](Installation-Mirrors) — the next steps
 - [GRUB Bootloader](../Bootloader-GRUB) — `retro grub` after install
 - [Arch Wiki: GRUB](https://wiki.archlinux.org/title/GRUB), [Arch Wiki: Kernel](https://wiki.archlinux.org/title/Kernel)
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Storage & Encryption](Installation-Storage) · **Next →** [Mirror Regions](Installation-Mirrors)
+
+[⬆ Back to the Installation overview](Installation)

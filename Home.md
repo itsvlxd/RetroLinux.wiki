@@ -43,25 +43,30 @@ This wiki is written in the same spirit as the [Arch Wiki](https://wiki.archlinu
 
 ## 📖 Getting Started
 
-New to RetroLinux? Start here.
+New to RetroLinux? Follow the journey:
 
-| Page | What it covers |
-|------|----------------|
-| [Installation](Installation) | The full guided install from the live ISO — index of all steps |
-| [Installation Basics](Installation-Basics) | Install type, release branch, and ricing mode |
-| [User Accounts](Installation-Accounts) | User account, root password, and hostname |
-| [Localization](Installation-Localization) | Keyboard layout, system language, and timezone |
-| [Display](Installation-Display) | Aspect ratio and resolution |
-| [Storage & Encryption](Installation-Storage) | Disk selection and LUKS encryption |
-| [Kernel & Bootloader](Installation-Kernel-Boot) | Kernel and GRUB theme, resolution, OS prober, snapshots, timeout |
-| [Mirror Regions](Installation-Mirrors) | Mirror regions and custom mirror |
-| [Services](Installation-Services) | Bluetooth, fingerprint, printing, and SSH |
-| [Software Choices](Installation-Software) | AUR helper, editor, file manager, and browser |
-| [Network Setup](Installation-Network) | Network type, WiFi, and Ethernet |
-| [Config & After](Installation-Config) | Writing the config, review, archinstall, chroot, first boot |
-| [First Boot](First-Boot) | What happens the first time you log in: `retro --load`, `retro --setup`, modules, drivers, keyring |
-| [Updates & Rollbacks](Updates-and-Rollbacks) | Keeping the system up to date with `retro --update`, and rolling back with Timeshift snapshots from GRUB |
-| [FAQ](FAQ) | Frequently asked questions from the community |
+| Step | Page | What you'll do |
+|------|------|----------------|
+| 1️⃣ | [Installation](Installation) | Boot the ISO and complete the guided install |
+| 2️⃣ | [First Boot](First-Boot) | What happens the first time you log in |
+| 3️⃣ | [Updates & Rollbacks](Updates-and-Rollbacks) | Keep it current, roll back with Timeshift |
+| 4️⃣ | [FAQ](FAQ) | Common questions from the community |
+
+### 🛠️ The installation walkthrough
+
+The install is one guided flow. Work through it in order:
+
+1. [Installation Basics](Installation-Basics) — install type, release branch, ricing mode
+2. [User Accounts](Installation-Accounts) — user account, root password, hostname
+3. [Localization](Installation-Localization) — keyboard layout, language, timezone
+4. [Display](Installation-Display) — aspect ratio and resolution
+5. [Storage & Encryption](Installation-Storage) — disk selection and LUKS encryption
+6. [Kernel & Bootloader](Installation-Kernel-Boot) — kernel and GRUB
+7. [Mirror Regions](Installation-Mirrors) — mirrors and custom mirror URL
+8. [Services](Installation-Services) — Bluetooth, fingerprint, printing, SSH
+9. [Software Choices](Installation-Software) — AUR helper, editor, file manager, browser
+10. [Network Setup](Installation-Network) — WiFi and Ethernet
+11. [Config & After](Installation-Config) — summary, archinstall, first boot
 
 ## 🧰 The `retro` Command
 

@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary><b>🛠️ Installation Steps</b></summary>
+<summary><b>🛠️ Installation Walkthrough</b></summary>
 
 - [Installation Basics](Installation-Basics)
 - [User Accounts](Installation-Accounts)

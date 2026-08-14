@@ -48,5 +48,12 @@ You can pick anything you like, but stick to letters, numbers, dashes, and under
 
 ## Related
 
-- [Localization](Installation-Localization) — the next steps
 - [Users](../cli-users) — managing users after installation
+
+---
+
+## Continue the walkthrough
+
+**← Previous:** [Installation Basics](Installation-Basics) · **Next →** [Localization](Installation-Localization)
+
+[⬆ Back to the Installation overview](Installation)
