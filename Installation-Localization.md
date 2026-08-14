@@ -23,7 +23,7 @@ Each friendly name maps to a standard keyboard code under the hood. A few exampl
 
 The installer **applies the layout to the live environment immediately** (`rx_set_keyboard_layout`), so if you picked right, the keys behave as expected from then on.
 
-<!-- SCREENSHOT: keyboard layout filter -->
+<img src="assets/installation-setup-keyboard-lang.png" width="800" alt="Keyboard layout filter">
 
 ---
 
@@ -37,7 +37,7 @@ Choose the system language. This sets your **locale**, which controls:
 
 The list is the full set of supported languages (English, French, German, Chinese, and many more). Your choice is stored as `<language>.UTF-8` — for example `en_US.UTF-8` — and passed to `archinstall` for the installed system.
 
-<!-- SCREENSHOT: language selection filter -->
+<img src="assets/installation-setup-system-lang.png" width="800" alt="Language selection filter">
 
 ---
 
@@ -52,7 +52,7 @@ Select your **timezone** from the full list (for example `Europe/Paris`, `Americ
 
 The list comes straight from `timedatectl list-timezones`, so whatever region you see in your installed system is available here too.
 
-<!-- SCREENSHOT: timezone selection filter -->
+<img src="assets/installation-select-timezone.png" width="800" alt="Timezone selection filter">
 
 ---
 

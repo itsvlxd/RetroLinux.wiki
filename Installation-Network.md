@@ -24,26 +24,28 @@ Your region and custom URL are stored (`MIRROR_REGIONS`, `CUSTOM_MIRRORS`) and p
 > [!TIP]
 > Pick the region closest to you geographically for the fastest downloads.
 
-<!-- SCREENSHOT: mirror region filter -->
-<!-- SCREENSHOT: custom mirror URL input -->
+<img src="assets/installation-select-mirror-region.png" width="800" alt="Mirror region filter">
+<img src="assets/installation-select-mirror-custom-region.png" width="800" alt="Custom mirror URL input">
 
 ---
 
-## Step 16 · Network connectivity check
+## Step 24 · Network setup
 
-This step verifies your internet connection works, because packages, the AUR helper, and the RetroLinux repo are all downloaded during installation.
+This step makes sure your machine can **reach the internet** during installation, because packages, the AUR helper, and the RetroLinux repo are all downloaded while installing.
 
-- If you are already connected, it moves straight on.
-- If you are on **Wi-Fi**, the installer walks you through selecting your network and entering the password. Wrong passwords are retried (up to 5 attempts with a short pause between each).
-- If you have **Ethernet**, it is detected and used automatically when present.
+The installer first asks which type of connection you want to use:
+
+- **WiFi** — the installer checks for a wireless adapter, then walks you through selecting your network and entering the password. Wrong passwords are retried (up to 5 attempts with a short pause between each).
+- **Ethernet** — the installer brings the wired interface up and verifies you have connectivity.
 
 Your choice is stored as `NETWORK_TYPE` (`WiFi` or `Ethernet`) with the `WIFI_SSID` (and password), and reused by the chroot post-install stage to connect the freshly-installed system.
 
 > [!NOTE]
 > A working internet connection is required — without it the installer cannot download packages or set up the AUR helper.
 
-<!-- SCREENSHOT: network connectivity check -->
-<!-- SCREENSHOT: Wi-Fi network selection -->
+<img src="assets/installation-select-network-type.png" width="800" alt="Network type selection">
+<img src="assets/installation-select-network-wifi.png" width="800" alt="Wi-Fi network selection">
+<img src="assets/installation-select-network-wifi-password.png" width="800" alt="Wi-Fi password input">
 
 ---
 

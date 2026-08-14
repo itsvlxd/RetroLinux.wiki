@@ -4,18 +4,18 @@ These steps enable the background services you may need: **Bluetooth**, **finger
 
 ---
 
-## Step 17 · Bluetooth
+## Step 16 · Bluetooth
 
 Enable the **Bluetooth service** if you use Bluetooth headphones, keyboards, mice, or other devices.
 
 - **Enable** — Bluetooth is available out of the box.
 - **Disable** — the service is not started; you can enable it later with `retro bluetooth`.
 
-<!-- SCREENSHOT: bluetooth confirmation screen -->
+<img src="assets/installation-setup-bluetooth.png" width="800" alt="Bluetooth service prompt">
 
 ---
 
-## Step 18 · Fingerprint
+## Step 17 · Fingerprint
 
 Optionally enable **fingerprint authentication** for login and sudo.
 
@@ -25,22 +25,22 @@ Optionally enable **fingerprint authentication** for login and sudo.
 > [!NOTE]
 > If enabled, `fprintd` is installed and PAM is configured so you can unlock with your fingerprint once you enroll one.
 
-<!-- SCREENSHOT: fingerprint confirmation screen -->
+<img src="assets/installation-setup-fingerprint.png" width="800" alt="Fingerprint authentication prompt">
 
 ---
 
-## Step 19 · Printing (CUPS)
+## Step 18 · Printing (CUPS)
 
 Enable the **CUPS printing service** to connect and manage printers.
 
 - If you own a printer, enable it.
 - If not, skip it — you can enable it later with `retro service` or `retro print`.
 
-<!-- SCREENSHOT: printing service confirmation screen -->
+<img src="assets/installation-setup-cups-printing.png" width="800" alt="CUPS printing service prompt">
 
 ---
 
-## Step 20 · SSH
+## Step 19 · SSH
 
 **SSH** lets you log into and manage this machine remotely. The installer asks several questions:
 
@@ -53,9 +53,11 @@ Enable the **CUPS printing service** to connect and manage printers.
 > [!TIP]
 > If you enable SSH, prefer **key-based** login and keep **root login disabled**. Passwords are brute-forceable; SSH keys are not. See the [SSH](../cli-ssh) page for details after install.
 
-<!-- SCREENSHOT: SSH enable confirmation -->
-<!-- SCREENSHOT: SSH port input -->
-<!-- SCREENSHOT: SSH authentication options -->
+<img src="assets/installation-setup-ssh.png" width="800" alt="SSH enable prompt">
+<img src="assets/installation-setup-ssh-port.png" width="800" alt="SSH port input">
+<img src="assets/installation-setup-ssh-password-login.png" width="800" alt="SSH password login prompt">
+<img src="assets/installation-setup-ssh-auth-key.png" width="800" alt="SSH key authentication prompt">
+<img src="assets/installation-setup-ssh-root-login.png" width="800" alt="SSH root login prompt">
 
 ---
 

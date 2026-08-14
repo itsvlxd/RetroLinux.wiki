@@ -4,7 +4,7 @@ These four steps pick the everyday applications that come preinstalled: an **AUR
 
 ---
 
-## Step 21 · AUR helper
+## Step 20 · AUR helper
 
 The **AUR** (Arch User Repository) is where community packages live — millions of packages not in the official repos. The installer picks your AUR helper:
 
@@ -13,11 +13,11 @@ The **AUR** (Arch User Repository) is where community packages live — millions
 
 Both work the same way day-to-day (`yay -S <pkg>` vs `paru -S <pkg>`). Your `retro` commands use whichever you choose for package operations.
 
-<!-- SCREENSHOT: AUR helper selection screen -->
+<img src="assets/installation-config-aur.png" width="800" alt="AUR helper selection">
 
 ---
 
-## Step 22 · Default text editor
+## Step 21 · Default text editor
 
 Pick the editor used by default across the system (for `$EDITOR`, git commits, cron, and other tools):
 
@@ -29,11 +29,11 @@ Pick the editor used by default across the system (for `$EDITOR`, git commits, c
 > [!TIP]
 > New to terminal editors? `nano` is the friendliest. `nvim` is worth learning eventually but has a learning curve.
 
-<!-- SCREENSHOT: editor selection screen -->
+<img src="assets/installation-select-editor.png" width="800" alt="Editor selection">
 
 ---
 
-## Step 23 · Default file manager
+## Step 22 · Default file manager
 
 Choose the file manager used when you open folders:
 
@@ -42,11 +42,11 @@ Choose the file manager used when you open folders:
 - **`nautilus`** — GNOME's file manager.
 - **`yazi`** — a blazing-fast terminal file manager.
 
-<!-- SCREENSHOT: file manager selection screen -->
+<img src="assets/installation-select-filemanager.png" width="800" alt="File manager selection">
 
 ---
 
-## Step 24 · Browser
+## Step 23 · Browser
 
 Pick which browser to install:
 
@@ -57,7 +57,7 @@ Pick which browser to install:
 
 Your choice is stored as `BROWSER_CHOICE` and set as the default XDG browser on first boot.
 
-<!-- SCREENSHOT: browser selection screen -->
+<img src="assets/installation-select-browser.png" width="800" alt="Browser selection">
 
 ---
 

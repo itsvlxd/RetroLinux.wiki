@@ -18,7 +18,7 @@ Pick the shape of your monitor:
 
 This narrows down the resolution list to only options that fit your screen.
 
-<!-- SCREENSHOT: aspect ratio selection screen -->
+<img src="assets/installation-config-monitor-ratio.png" width="800" alt="Aspect ratio selection">
 
 ### 2. Resolution
 
@@ -33,7 +33,7 @@ Whatever you pick is stored as `BOOT_VIDEO_GRUB` and reused later in the **GRUB*
 > [!TIP]
 > If you are unsure, pick your monitor's native resolution or **Auto**. You can always change it later with `retro display` or in Settings.
 
-<!-- SCREENSHOT: resolution selection screen -->
+<img src="assets/installation-config-monitor-res.png" width="800" alt="Resolution selection">
 
 ---
 

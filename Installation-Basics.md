@@ -13,7 +13,7 @@ The installer asks whether you want a **Complete** or **Minimal** install.
 
 > Both install the exact same base system. The only difference is which optional modules get included on top.
 
-<!-- SCREENSHOT: installation type selection screen -->
+<img src="assets/installation-select-type.png" width="800" alt="Installation type selection">
 
 ---
 
@@ -29,7 +29,7 @@ Next, pick which branch of RetroLinux you want to run:
 
 Your choice is saved as the `RETRO_BRANCH` variable and used later when the RetroLinux repo is deployed to `/opt/retrolinux`.
 
-<!-- SCREENSHOT: release branch selection screen -->
+<img src="assets/installation-select-release-branch.png" width="800" alt="Release branch selection">
 
 ---
 
@@ -42,7 +42,7 @@ This controls how your desktop configuration is managed after install:
 
 > The mental model: *Managed* = the repo owns your config; *Manual* = you own it.
 
-<!-- SCREENSHOT: ricing mode selection screen -->
+<img src="assets/installation-select-ricing-mode.png" width="800" alt="Ricing mode selection">
 
 ---
 

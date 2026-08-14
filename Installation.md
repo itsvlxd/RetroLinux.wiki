@@ -8,7 +8,6 @@ This guide splits the installer into **topic pages** — one for each group of r
 
 ## 📷 Screenshot
 
-<!-- SCREENSHOT: the live ISO boot screen with the retroinstall welcome banner -->
 <img src="https://raw.githubusercontent.com/itsvlxd/RetroLinux/develop/assets/screenshots/retro-installer-iso.png" width="900" alt="RetroLinux installer">
 
 ---
