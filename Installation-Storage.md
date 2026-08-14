@@ -4,6 +4,24 @@ These two steps decide **where** RetroLinux goes (which disk) and **how** it pro
 
 ---
 
+## What is LUKS?
+
+**LUKS** (Linux Unified Key Setup) is the standard for **disk encryption** on Linux. If your laptop or drive is lost or stolen, an attacker cannot read your files without the password — the data is scrambled and only decryptable with the right key.
+
+Here is how it works in plain terms:
+
+- **Encryption happens at the block level.** LUKS wraps the whole disk (or partition) in an encrypted container. Everything written to it is scrambled on the fly, so the filesystem inside (here, BTRFS) stores only ciphertext. You cannot see file names, sizes, or contents without unlocking it first.
+- **One password unlocks it, but it is not the key itself.** When you set the LUKS password, the installer generates a random master key and encrypts that key *with* your password. This is why changing your password later is instant — it only re-encrypts the master key, not the whole disk.
+- **It layers cleanly with BTRFS.** Encryption happens *below* the filesystem: LUKS wraps the disk, BTRFS lives inside the unlocked container. That means you still get BTRFS snapshots, compression, and Timeshift rollbacks *on top of* full-disk encryption — the best of both.
+- **You unlock it at boot.** After GRUB loads, you type your LUKS password before the system starts. Only then is the disk decrypted and the OS booted. If you forget it, the data stays locked.
+
+Because the encryption key is derived from your password, its strength depends on both the password *and* how long key derivation takes — that is exactly what the **iteration time** setting below controls.
+
+> [!TIP]
+> Want the deep dive? The [Arch Wiki LUKS article](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system) covers the cryptsetup flow, key slots, and everything else in detail.
+
+---
+
 ## Step 11 · Disk selection
 
 This is the most important step. You pick **which disk to install RetroLinux onto**.
@@ -41,6 +59,9 @@ You can enable **LUKS encryption** to protect your data at rest, if your laptop 
 
 If you already created a user password, the installer offers to **reuse the same password** for LUKS, or you can set a **separate LUKS password**. A separate one is more secure (your encryption key is not tied to your login), but you then have two passwords to remember.
 
+> [!NOTE]
+> This password is the **key to everything on the disk**. It is separate from your login password and there is no recovery — if you lose it, your data is permanently unrecoverable. Use something long, unique, and that you will not forget.
+
 <img src="assets/installation-setup-luks-password.png" width="800" alt="LUKS password input" style="border-radius: 12px;">
 
 ### Iteration time
@@ -54,6 +75,9 @@ This is how long the key derivation takes on boot:
 | `60000 ms` | Most secure, slowest boot |
 
 Higher values make brute-forcing the password harder, at the cost of a slower boot. The stored value is used as `iter_time` for `archinstall` and shown in the final summary.
+
+> [!NOTE]
+> The iteration time is how many times LUKS stretches your password into the actual decryption key. More iterations mean an attacker must spend much more time guessing each password, while you only pay the cost once at every boot. 5000 ms is a good balance for most machines; use higher values if your data is especially sensitive.
 
 <img src="assets/installation-setup-luks-key-iteration-time.png" width="800" alt="LUKS iteration time selection" style="border-radius: 12px;">
 
