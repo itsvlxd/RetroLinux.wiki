@@ -35,9 +35,13 @@ You can enable **LUKS encryption** to protect your data at rest, if your laptop 
 > [!TIP]
 > Encryption is strongly recommended, especially on laptops. If you encrypt, you must enter this password at every boot before the system starts.
 
+<img src="assets/installation-setup-luks.png" width="800" alt="LUKS encryption confirmation" style="border-radius: 12px;">
+
 ### Password
 
 If you already created a user password, the installer offers to **reuse the same password** for LUKS, or you can set a **separate LUKS password**. A separate one is more secure (your encryption key is not tied to your login), but you then have two passwords to remember.
+
+<img src="assets/installation-setup-luks-password.png" width="800" alt="LUKS password input" style="border-radius: 12px;">
 
 ### Iteration time
 
@@ -51,8 +55,6 @@ This is how long the key derivation takes on boot:
 
 Higher values make brute-forcing the password harder, at the cost of a slower boot. The stored value is used as `iter_time` for `archinstall` and shown in the final summary.
 
-<img src="assets/installation-setup-luks.png" width="800" alt="LUKS encryption confirmation" style="border-radius: 12px;">
-<img src="assets/installation-setup-luks-password.png" width="800" alt="LUKS password input" style="border-radius: 12px;">
 <img src="assets/installation-setup-luks-key-iteration-time.png" width="800" alt="LUKS iteration time selection" style="border-radius: 12px;">
 
 ---

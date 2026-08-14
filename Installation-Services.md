@@ -45,19 +45,27 @@ Enable the **CUPS printing service** to connect and manage printers.
 **SSH** lets you log into and manage this machine remotely. The installer asks several questions:
 
 1. **Enable SSH?** — if no, this step ends.
+
+   <img src="assets/installation-setup-ssh.png" width="800" alt="SSH enable prompt" style="border-radius: 12px;">
+
 2. **Port** — the port the SSH server listens on (default `22`). Pick something non-standard to reduce automated scans.
+
+   <img src="assets/installation-setup-ssh-port.png" width="800" alt="SSH port input" style="border-radius: 12px;">
+
 3. **Password login** — allow logging in with passwords.
+
+   <img src="assets/installation-setup-ssh-password-login.png" width="800" alt="SSH password login prompt" style="border-radius: 12px;">
+
 4. **Public key login** — allow logging in with SSH keys.
+
+   <img src="assets/installation-setup-ssh-auth-key.png" width="800" alt="SSH key authentication prompt" style="border-radius: 12px;">
+
 5. **Root login** — whether the root account can log in over SSH.
+
+   <img src="assets/installation-setup-ssh-root-login.png" width="800" alt="SSH root login prompt" style="border-radius: 12px;">
 
 > [!TIP]
 > If you enable SSH, prefer **key-based** login and keep **root login disabled**. Passwords are brute-forceable; SSH keys are not. See the [SSH](../cli-ssh) page for details after install.
-
-<img src="assets/installation-setup-ssh.png" width="800" alt="SSH enable prompt" style="border-radius: 12px;">
-<img src="assets/installation-setup-ssh-port.png" width="800" alt="SSH port input" style="border-radius: 12px;">
-<img src="assets/installation-setup-ssh-password-login.png" width="800" alt="SSH password login prompt" style="border-radius: 12px;">
-<img src="assets/installation-setup-ssh-auth-key.png" width="800" alt="SSH key authentication prompt" style="border-radius: 12px;">
-<img src="assets/installation-setup-ssh-root-login.png" width="800" alt="SSH root login prompt" style="border-radius: 12px;">
 
 ---
 
