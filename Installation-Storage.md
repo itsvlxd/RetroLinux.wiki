@@ -13,8 +13,6 @@ This is the most important step. You pick **which disk to install RetroLinux ont
 
 <img src="assets/installation-select-install-disk.png" width="800" alt="Disk selection" style="border-radius: 12px;">
 
-### What is BTRFS?
-
 > [!NOTE]
 > ### What is BTRFS?
 >
@@ -45,8 +43,6 @@ The disk name is stored as `DISK_SELECTED` (for example `/dev/sda`) and used by 
 ## Step 12 · Disk encryption (LUKS)
 
 You can enable **LUKS encryption** to protect your data at rest, if your laptop is stolen, the drive contents stay unreadable without the password.
-
-### What is LUKS?
 
 > [!NOTE]
 > ### What is LUKS?
