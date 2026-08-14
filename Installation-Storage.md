@@ -18,8 +18,8 @@ If you decline the wipe confirmation, the installer goes back so you can pick a 
 
 The disk name is stored as `DISK_SELECTED` (for example `/dev/sda`) and used by the configuration step to build the partition layout.
 
-<img src="assets/installation-select-install-disk.png" width="800" alt="Disk selection">
-<img src="assets/installation-select-install-disk-wipe-confirm.png" width="800" alt="Disk wipe confirmation">
+<img src="assets/installation-select-install-disk.png" width="800" alt="Disk selection" style="border-radius: 12px;">
+<img src="assets/installation-select-install-disk-wipe-confirm.png" width="800" alt="Disk wipe confirmation" style="border-radius: 12px;">
 
 ---
 
@@ -51,9 +51,9 @@ This is how long the key derivation takes on boot:
 
 Higher values make brute-forcing the password harder, at the cost of a slower boot. The stored value is used as `iter_time` for `archinstall` and shown in the final summary.
 
-<img src="assets/installation-setup-luks.png" width="800" alt="LUKS encryption confirmation">
-<img src="assets/installation-setup-luks-password.png" width="800" alt="LUKS password input">
-<img src="assets/installation-setup-luks-key-iteration-time.png" width="800" alt="LUKS iteration time selection">
+<img src="assets/installation-setup-luks.png" width="800" alt="LUKS encryption confirmation" style="border-radius: 12px;">
+<img src="assets/installation-setup-luks-password.png" width="800" alt="LUKS password input" style="border-radius: 12px;">
+<img src="assets/installation-setup-luks-key-iteration-time.png" width="800" alt="LUKS iteration time selection" style="border-radius: 12px;">
 
 ---
 

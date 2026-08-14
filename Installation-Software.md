@@ -13,7 +13,7 @@ The **AUR** (Arch User Repository) is where community packages live — millions
 
 Both work the same way day-to-day (`yay -S <pkg>` vs `paru -S <pkg>`). Your `retro` commands use whichever you choose for package operations.
 
-<img src="assets/installation-config-aur.png" width="800" alt="AUR helper selection">
+<img src="assets/installation-config-aur.png" width="800" alt="AUR helper selection" style="border-radius: 12px;">
 
 ---
 
@@ -29,7 +29,7 @@ Pick the editor used by default across the system (for `$EDITOR`, git commits, c
 > [!TIP]
 > New to terminal editors? `nano` is the friendliest. `nvim` is worth learning eventually but has a learning curve.
 
-<img src="assets/installation-select-editor.png" width="800" alt="Editor selection">
+<img src="assets/installation-select-editor.png" width="800" alt="Editor selection" style="border-radius: 12px;">
 
 ---
 
@@ -42,7 +42,7 @@ Choose the file manager used when you open folders:
 - **`nautilus`** — GNOME's file manager.
 - **`yazi`** — a blazing-fast terminal file manager.
 
-<img src="assets/installation-select-filemanager.png" width="800" alt="File manager selection">
+<img src="assets/installation-select-filemanager.png" width="800" alt="File manager selection" style="border-radius: 12px;">
 
 ---
 
@@ -57,7 +57,7 @@ Pick which browser to install:
 
 Your choice is stored as `BROWSER_CHOICE` and set as the default XDG browser on first boot.
 
-<img src="assets/installation-select-browser.png" width="800" alt="Browser selection">
+<img src="assets/installation-select-browser.png" width="800" alt="Browser selection" style="border-radius: 12px;">
 
 ---
 

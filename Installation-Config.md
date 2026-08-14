@@ -40,7 +40,7 @@ Review it carefully. You can either:
 - **Install now** — proceed to the real installation.
 - **Go back** — re-run the installer to change anything (your answers are kept).
 
-<img src="assets/installation-config-summary.png" width="800" alt="Installation summary table">
+<img src="assets/installation-config-summary.png" width="800" alt="Installation summary table" style="border-radius: 12px;">
 
 ---
 
@@ -72,7 +72,7 @@ Immediately after `archinstall` completes, RetroLinux runs a **post-install pass
 4. **RetroLinux repo** — deploys the framework to `/opt/retrolinux` (copied from the ISO if present, otherwise cloned from GitHub).
 5. **State** — saves all your installer choices to `~/.retro_install` so the first-boot stage knows how to configure things.
 
-<img src="assets/installation-post-essential-packages.png" width="800" alt="Post-install essential packages">
+<img src="assets/installation-post-essential-packages.png" width="800" alt="Post-install essential packages" style="border-radius: 12px;">
 
 ---
 

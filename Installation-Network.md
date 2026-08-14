@@ -24,8 +24,8 @@ Your region and custom URL are stored (`MIRROR_REGIONS`, `CUSTOM_MIRRORS`) and p
 > [!TIP]
 > Pick the region closest to you geographically for the fastest downloads.
 
-<img src="assets/installation-select-mirror-region.png" width="800" alt="Mirror region filter">
-<img src="assets/installation-select-mirror-custom-region.png" width="800" alt="Custom mirror URL input">
+<img src="assets/installation-select-mirror-region.png" width="800" alt="Mirror region filter" style="border-radius: 12px;">
+<img src="assets/installation-select-mirror-custom-region.png" width="800" alt="Custom mirror URL input" style="border-radius: 12px;">
 
 ---
 
@@ -43,9 +43,9 @@ Your choice is stored as `NETWORK_TYPE` (`WiFi` or `Ethernet`) with the `WIFI_SS
 > [!NOTE]
 > A working internet connection is required — without it the installer cannot download packages or set up the AUR helper.
 
-<img src="assets/installation-select-network-type.png" width="800" alt="Network type selection">
-<img src="assets/installation-select-network-wifi.png" width="800" alt="Wi-Fi network selection">
-<img src="assets/installation-select-network-wifi-password.png" width="800" alt="Wi-Fi password input">
+<img src="assets/installation-select-network-type.png" width="800" alt="Network type selection" style="border-radius: 12px;">
+<img src="assets/installation-select-network-wifi.png" width="800" alt="Wi-Fi network selection" style="border-radius: 12px;">
+<img src="assets/installation-select-network-wifi-password.png" width="800" alt="Wi-Fi password input" style="border-radius: 12px;">
 
 ---
 

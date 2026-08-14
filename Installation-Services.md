@@ -11,7 +11,7 @@ Enable the **Bluetooth service** if you use Bluetooth headphones, keyboards, mic
 - **Enable** — Bluetooth is available out of the box.
 - **Disable** — the service is not started; you can enable it later with `retro bluetooth`.
 
-<img src="assets/installation-setup-bluetooth.png" width="800" alt="Bluetooth service prompt">
+<img src="assets/installation-setup-bluetooth.png" width="800" alt="Bluetooth service prompt" style="border-radius: 12px;">
 
 ---
 
@@ -25,7 +25,7 @@ Optionally enable **fingerprint authentication** for login and sudo.
 > [!NOTE]
 > If enabled, `fprintd` is installed and PAM is configured so you can unlock with your fingerprint once you enroll one.
 
-<img src="assets/installation-setup-fingerprint.png" width="800" alt="Fingerprint authentication prompt">
+<img src="assets/installation-setup-fingerprint.png" width="800" alt="Fingerprint authentication prompt" style="border-radius: 12px;">
 
 ---
 
@@ -36,7 +36,7 @@ Enable the **CUPS printing service** to connect and manage printers.
 - If you own a printer, enable it.
 - If not, skip it — you can enable it later with `retro service` or `retro print`.
 
-<img src="assets/installation-setup-cups-printing.png" width="800" alt="CUPS printing service prompt">
+<img src="assets/installation-setup-cups-printing.png" width="800" alt="CUPS printing service prompt" style="border-radius: 12px;">
 
 ---
 
@@ -53,11 +53,11 @@ Enable the **CUPS printing service** to connect and manage printers.
 > [!TIP]
 > If you enable SSH, prefer **key-based** login and keep **root login disabled**. Passwords are brute-forceable; SSH keys are not. See the [SSH](../cli-ssh) page for details after install.
 
-<img src="assets/installation-setup-ssh.png" width="800" alt="SSH enable prompt">
-<img src="assets/installation-setup-ssh-port.png" width="800" alt="SSH port input">
-<img src="assets/installation-setup-ssh-password-login.png" width="800" alt="SSH password login prompt">
-<img src="assets/installation-setup-ssh-auth-key.png" width="800" alt="SSH key authentication prompt">
-<img src="assets/installation-setup-ssh-root-login.png" width="800" alt="SSH root login prompt">
+<img src="assets/installation-setup-ssh.png" width="800" alt="SSH enable prompt" style="border-radius: 12px;">
+<img src="assets/installation-setup-ssh-port.png" width="800" alt="SSH port input" style="border-radius: 12px;">
+<img src="assets/installation-setup-ssh-password-login.png" width="800" alt="SSH password login prompt" style="border-radius: 12px;">
+<img src="assets/installation-setup-ssh-auth-key.png" width="800" alt="SSH key authentication prompt" style="border-radius: 12px;">
+<img src="assets/installation-setup-ssh-root-login.png" width="800" alt="SSH root login prompt" style="border-radius: 12px;">
 
 ---
 

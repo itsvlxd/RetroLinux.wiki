@@ -16,7 +16,7 @@ Pick the Linux kernel — the core of the operating system:
 > [!NOTE]
 > You are not stuck with this choice — you can change the default boot kernel later with `retro grub` or in Settings, and install extra kernels anytime. This step just decides which one is installed first and set as the default.
 
-<img src="assets/installation-select-kernal.png" width="800" alt="Kernel selection">
+<img src="assets/installation-select-kernal.png" width="800" alt="Kernel selection" style="border-radius: 12px;">
 
 ---
 
@@ -31,7 +31,7 @@ Pick the look of your boot menu:
 - **`retropunk`**
 - **`retrolinux`**
 
-<img src="assets/installation-select-grub-theme.png" width="800" alt="GRUB theme selection">
+<img src="assets/installation-select-grub-theme.png" width="800" alt="GRUB theme selection" style="border-radius: 12px;">
 
 ### 2. Framebuffer resolution
 
@@ -40,7 +40,7 @@ The resolution GRUB shows at boot, pre-filled from your display choice. The list
 - Pick the resolution that fits your monitor for a crisp boot menu.
 - Choose **Custom** to type any resolution (for example `1920x1080`).
 
-<img src="assets/installation-select-grub-resolution.png" width="800" alt="GRUB resolution selection">
+<img src="assets/installation-select-grub-resolution.png" width="800" alt="GRUB resolution selection" style="border-radius: 12px;">
 
 ### 3. OS Prober
 
@@ -52,7 +52,7 @@ Whether GRUB detects **other operating systems** installed on your machine (Wind
 > [!NOTE]
 > OS Prober needs the `os-prober` package and scans all disks at boot-menu generation time. If you enable it later, `retro grub` handles it for you.
 
-<img src="assets/installation-select-grub-os-probe.png" width="800" alt="OS prober prompt">
+<img src="assets/installation-select-grub-os-probe.png" width="800" alt="OS prober prompt" style="border-radius: 12px;">
 
 ### 4. Snapshot boot entries
 
@@ -61,7 +61,7 @@ RetroLinux wires **Timeshift snapshots into GRUB**, so you can boot directly int
 - **Enable (recommended)** — a "RetroLinux Snapshots" submenu appears at boot.
 - **Disable** — no snapshot entries in the menu.
 
-<img src="assets/installation-select-grub-btrfs-snapshotspng.png" width="800" alt="Snapshot boot prompt">
+<img src="assets/installation-select-grub-btrfs-snapshotspng.png" width="800" alt="Snapshot boot prompt" style="border-radius: 12px;">
 
 ### 5. Timeout
 
@@ -70,7 +70,7 @@ How long GRUB waits before booting the default entry, in seconds (default `10`).
 - A low timeout boots faster.
 - A higher timeout gives you time to pick a different entry or snapshot.
 
-<img src="assets/installation-select-grub-boot-timeout.png" width="800" alt="Boot timeout input">
+<img src="assets/installation-select-grub-boot-timeout.png" width="800" alt="Boot timeout input" style="border-radius: 12px;">
 
 ---
 
