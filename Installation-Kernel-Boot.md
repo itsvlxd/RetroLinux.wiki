@@ -28,8 +28,8 @@ The installer configures **GRUB** as your bootloader with several choices:
 
 Pick the look of your boot menu:
 
-- **`retropunk`**
-- **`retrolinux`**
+- **`retropunk`** — a cyberpunk-inspired GRUB theme with circuit-board designs and a sharp, rigid aesthetic.
+- **`retrolinux`** — the default theme, a cozy retro CRT monitor with pixelated art style.
 
 <img src="assets/installation-select-grub-theme.png" width="800" alt="GRUB theme selection" style="border-radius: 12px;">
 
