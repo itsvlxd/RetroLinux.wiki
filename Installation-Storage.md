@@ -68,6 +68,9 @@ You can enable **LUKS encryption** to protect your data at rest, if your laptop 
 > [!TIP]
 > Encryption is strongly recommended, especially on laptops. If you encrypt, you must enter this password at every boot before the system starts.
 
+> [!WARNING]
+> If you enable LUKS, **hibernation will not work**. Hibernation writes your RAM to the swap disk and restores it on next boot, but with encryption the swap image is unreadable before the LUKS password is entered. Instead of hibernating, encrypted systems use **suspend to RAM** (sleep), which keeps your session in memory and is fine to use.
+
 <img src="assets/installation-setup-luks.png" width="800" alt="LUKS encryption confirmation" style="border-radius: 12px;">
 
 ### Password
