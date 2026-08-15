@@ -42,9 +42,12 @@ Enable the **CUPS printing service** to connect and manage printers.
 
 ## Step 19 · SSH
 
-**SSH** (Secure Shell) is a protocol for securely logging into and managing a computer over a network. The name comes from the original tool that replaced insecure remote shells: instead of sending your password and commands as plain text over the wire, SSH encrypts everything between your machine and the remote one. It lets you open a terminal on another computer as if you were sitting in front of it, no matter where it is — a laptop on the same Wi-Fi, a server in a data center, or a machine behind a firewall.
-
-SSH works in two parts on your machine: the **server** (`sshd`) listens for incoming connections so you can log in from elsewhere, and the **client** (`ssh`) is what you type into when you connect out to another machine. Enabling the SSH service below makes your computer reachable remotely.
+> [!NOTE]
+> ### What is SSH?
+>
+> **SSH** (Secure Shell) is a protocol for securely logging into and managing a computer over a network. The name comes from the original tool that replaced insecure remote shells: instead of sending your password and commands as plain text over the wire, SSH encrypts everything between your machine and the remote one. It lets you open a terminal on another computer as if you were sitting in front of it, no matter where it is — a laptop on the same Wi-Fi, a server in a data center, or a machine behind a firewall.
+>
+> SSH works in two parts on your machine: the **server** (`sshd`) listens for incoming connections so you can log in from elsewhere, and the **client** (`ssh`) is what you type into when you connect out to another machine. Enabling the SSH service below makes your computer reachable remotely.
 
 The installer asks several questions:
 
