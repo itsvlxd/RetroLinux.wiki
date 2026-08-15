@@ -60,11 +60,6 @@ You can enable **LUKS encryption** to protect your data at rest, if your laptop 
 >
 > Want the deep dive? The [Arch Wiki LUKS article](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system) covers the cryptsetup flow, key slots, and everything else in detail.
 
-### Enable or skip
-
-- **Enable** — you will be asked for a password and an iteration time (below).
-- **Disable** — no disk encryption; the installer proceeds without it.
-
 > [!TIP]
 > Encryption is strongly recommended, especially on laptops. If you encrypt, you must enter this password at every boot before the system starts.
 
